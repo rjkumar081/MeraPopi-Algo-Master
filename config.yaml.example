@@ -1,0 +1,28 @@
+dhan:
+  client_id: "YOUR_CLIENT_ID"
+  api_key: "YOUR_API_KEY"
+  access_token: "YOUR_ACCESS_TOKEN"
+
+trade:
+  symbol: "1660"
+  exchange_segment: "NSE_EQ"
+  instrument: "EQUITY"
+  qty: 1
+  product_type: "INTRADAY"
+  order_type: "MARKET"
+  check_interval_seconds: 60
+  bo_enabled: true
+
+strategy:
+  ema_short: 9
+  ema_long: 21
+  stoploss_pct: 0.5
+  target_pct: 1.0
+
+telegram:
+  enabled: true
+  bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
+  chat_id: "YOUR_TELEGRAM_CHAT_ID"
+
+logging:
+  log_file: "trades.log"
